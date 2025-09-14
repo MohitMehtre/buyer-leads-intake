@@ -36,6 +36,17 @@ yarn-error.log*
 # vercel
 .vercel
 
-# typescript
+# TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# Editor configs
+.vscode/
+.idea/
+
+# TurboRepo/Turbopack
+.turbo/
+
+# Prisma (generated files)
+src/generated/prisma/
+
